@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>クレカ比較ナビ | クレジットカード徹底比較・おすすめ紹介</title>
+  <meta name="description" content="クレジットカードの比較・ランキング・おすすめ情報を発信。ポイント還元率・年会費・特典で最適なカードを見つけよう。">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif; color: #333; background: #f8f9fa; }
+    header { background: linear-gradient(135deg, #1a237e 0%, #283593 100%); color: white; padding: 1rem 2rem; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+    header h1 { font-size: 1.8rem; font-weight: 700; }
+    header p { font-size: 0.9rem; opacity: 0.85; margin-top: 0.3rem; }
+    nav { background: #283593; padding: 0 2rem; }
+    nav ul { list-style: none; display: flex; gap: 0; }
+    nav ul li a { display: block; color: #c5cae9; padding: 0.8rem 1.2rem; text-decoration: none; font-size: 0.95rem; transition: background 0.2s; }
+    nav ul li a:hover { background: rgba(255,255,255,0.1); color: white; }
+    .hero { background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%); padding: 3rem 2rem; text-align: center; }
+    .hero h2 { font-size: 2rem; color: #1a237e; margin-bottom: 1rem; }
+    .hero p { font-size: 1.1rem; color: #555; max-width: 600px; margin: 0 auto; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 2rem; }
+    .section-title { font-size: 1.5rem; font-weight: 700; color: #1a237e; border-left: 4px solid #1976d2; padding-left: 1rem; margin-bottom: 1.5rem; }
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; margin-bottom: 3rem; }
+    .card { background: white; border-radius: 12px; padding: 1.5rem; box-shadow: 0 2px 12px rgba(0,0,0,0.08); border: 1px solid #e0e0e0; transition: transform 0.2s, box-shadow 0.2s; }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0,0,0,0.12); }
+    .card-badge { display: inline-block; background: #ff6f00; color: white; font-size: 0.75rem; font-weight: 700; padding: 0.25rem 0.75rem; border-radius: 20px; margin-bottom: 0.75rem; }
+    .card h3 { font-size: 1.2rem; color: #1a237e; margin-bottom: 0.5rem; }
+    .card .card-meta { display: flex; gap: 1rem; margin: 0.75rem 0; flex-wrap: wrap; }
+    .card .meta-item { font-size: 0.85rem; color: #666; }
+    .card .meta-item strong { color: #e53935; }
+    .card p { font-size: 0.9rem; color: #666; line-height: 1.6; margin-bottom: 1rem; }
+    .btn-apply { display: block; background: linear-gradient(135deg, #e53935 0%, #c62828 100%); color: white; text-align: center; padding: 0.75rem; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.95rem; transition: opacity 0.2s; }
+    .btn-apply:hover { opacity: 0.9; }
+    .articles-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.2rem; margin-bottom: 3rem; }
+    .article-card { background: white; border-radius: 10px; padding: 1.2rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); border: 1px solid #e8e8e8; }
+    .article-card .tag { font-size: 0.75rem; background: #e3f2fd; color: #1976d2; padding: 0.2rem 0.6rem; border-radius: 12px; margin-bottom: 0.5rem; display: inline-block; }
+    .article-card h4 { font-size: 1rem; color: #333; line-height: 1.5; margin-bottom: 0.5rem; }
+    .article-card a { color: #1976d2; text-decoration: none; }
+    .article-card a:hover { text-decoration: underline; }
+    footer { background: #1a237e; color: #c5cae9; text-align: center; padding: 2rem; margin-top: 2rem; font-size: 0.85rem; }
+    footer a { color: #90caf9; text-decoration: none; }
+    .ranking-badge { font-size: 1.5rem; font-weight: 900; color: #ff6f00; }
+    .disclaimer { background:#fff3e0; border-left:4px solid #ff6f00; padding:1rem; border-radius:4px; font-size:0.85rem; color:#666; margin-bottom: 2rem; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>&#x1F4B3; クレカ比較ナビ</h1>
+  <p>最新のクレジットカード情報・比較・おすすめを徹底解説</p>
+</header>
+<nav>
+  <ul>
+    <li><a href="index.html">ホーム</a></li>
+    <li><a href="ranking.html">ランキング</a></li>
+    <li><a href="beginner.html">初心者向け</a></li>
+    <li><a href="cashback.html">キャッシュバック</a></li>
+    <li><a href="gold.html">ゴールドカード</a></li>
+  </ul>
+</nav>
+
+<div class="hero">
+  <h2>あなたにぴったりのクレカが見つかる</h2>
+  <p>ポイント還元率・年会費・特典を徹底比較。最新のおすすめクレジットカードをご紹介します。</p>
+</div>
+
+<div class="container">
+  <h2 class="section-title">&#x1F3C6; おすすめクレジットカード TOP3</h2>
+  <div class="cards-grid">
+    <div class="card">
+      <span class="ranking-badge">&#x1F947; 1位</span>
+      <span class="card-badge">高還元率</span>
+      <h3>三井住友カード（NL）</h3>
+      <div class="card-meta">
+        <span class="meta-item">年会費：<strong>永年無料</strong></span>
+        <span class="meta-item">還元率：<strong>最大5%</strong></span>
+      </div>
+      <p>対象のコンビニ・飲食店でタッチ決済するとポイント最大5%還元。年会費永年無料で初めてのカードに最適。</p>
+      <a href="#" class="btn-apply">&#x25B6; 詳細・申し込みはこちら</a>
+    </div>
+    <div class="card">
+      <span class="ranking-badge">&#x1F948; 2位</span>
+      <span class="card-badge">楽天経済圏</span>
+      <h3>楽天カード</h3>
+      <div class="card-meta">
+        <span class="meta-item">年会費：<strong>永年無料</strong></span>
+        <span class="meta-item">還元率：<strong>1.0%〜</strong></span>
+      </div>
+      <p>楽天市場でのお買い物で最大3倍のポイント還元。楽天経済圏をフル活用したい方に断然おすすめ。</p>
+      <a href="#" class="btn-apply">&#x25B6; 詳細・申し込みはこちら</a>
+    </div>
+    <div class="card">
+      <span class="ranking-badge">&#x1F949; 3位</span>
+      <span class="card-badge">PayPay連携</span>
+      <h3>PayPayカード</h3>
+      <div class="card-meta">
+        <span class="meta-item">年会費：<strong>永年無料</strong></span>
+        <span class="meta-item">還元率：<strong>1.0%〜</strong></span>
+      </div>
+      <p>PayPayとの連携でポイントがザクザク貯まる。Yahoo!ショッピングやLOHACOでもお得にお買い物できる。</p>
+      <a href="#" class="btn-apply">&#x25B6; 詳細・申し込みはこちら</a>
+    </div>
+  </div>
+
+  <h2 class="section-title">&#x1F4DD; 新着記事・お役立ち情報</h2>
+  <div class="articles-grid">
+    <div class="article-card">
+      <span class="tag">初心者向け</span>
+      <h4><a href="#">クレジットカードの選び方｜初めてのカードで失敗しない5つのポイント</a></h4>
+    </div>
+    <div class="article-card">
+      <span class="tag">還元率比較</span>
+      <h4><a href="#">ポイント還元率ランキング TOP10｜最もお得なカードは？</a></h4>
+    </div>
+    <div class="article-card">
+      <span class="tag">ゴールドカード</span>
+      <h4><a href="#">年会費無料のゴールドカードまとめ｜ステータスと特典を比較</a></h4>
+    </div>
+    <div class="article-card">
+      <span class="tag">キャッシュバック</span>
+      <h4><a href="#">キャッシュバック系クレカ比較｜現金で戻るお得なカード選び</a></h4>
+    </div>
+    <div class="article-card">
+      <span class="tag">旅行・出張</span>
+      <h4><a href="#">空港ラウンジ無料！旅行に強いクレジットカード比較</a></h4>
+    </div>
+    <div class="article-card">
+      <span class="tag">学生向け</span>
+      <h4><a href="#">学生でも作れるクレジットカードおすすめ5選｜審査に通りやすいのは？</a></h4>
+    </div>
+  </div>
+
+  <p class="disclaimer">
+    ※ 当サイトはアフィリエイト広告を含みます。掲載情報は各カード会社の公式サイトでご確認ください。カードのご利用には審査があります。
+  </p>
+</div>
+
+<footer>
+  <p>&copy; 2024 クレカ比較ナビ | <a href="#">プライバシーポリシー</a> | <a href="#">お問い合わせ</a></p>
+</footer>
+</body>
+</html>
